@@ -122,3 +122,6 @@ ItemIndex = 14 'Item index for 15th item in the array that is 0 based
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 Result = Convert(Dimensions, ItemIndex, True)  'Result holds an array (5, 1, 8)
 ```
+# See Also
+* [[Conv|Conv-Function]]
+* [[ConvRev|ConvRev-Function]]
