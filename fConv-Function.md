@@ -1,0 +1,1 @@
+Function accepts an InputArray that represents settings for the conversion and converts the number input accordingly.
