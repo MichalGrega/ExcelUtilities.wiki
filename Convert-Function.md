@@ -1,4 +1,4 @@
-Module: [modStringFunctions](https://github.com/MichalGrega/ExcelUtilities/blob/main/Complete_Modules/modStringFunctions.bas)
+Module: [modStringFunctions](../../blob/main/Complete_Modules/modStringFunctions.bas)
 
 Function accepts an array that represents settings for the conversion, converts the number input accordingly and returns an array of results for each counter position. The result array will be 1 dimensional and will have lower and upper bound of the first dimension of the _InputArray_. \
 \
@@ -122,6 +122,9 @@ ItemIndex = 14 'Item index for 15th item in the array that is 0 based
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 Result = Convert(Dimensions, ItemIndex, True)  'Result holds an array (5, 1, 8)
 ```
+# Dependancies
+* [[fClng|fCLng Function]]
+
 # See Also
 * [[Conv|Conv-Function]]
 * [[ConvRev|ConvRev-Function]]
