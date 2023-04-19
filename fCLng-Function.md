@@ -1,3 +1,5 @@
+Module: [modStringFunctions](../../blob/main/Complete_Modules/modStringFunctions.bas)\
+\
 Converts an input value to a [Long](https://learn.microsoft.com/en-us/office/vba/language/glossary/vbe-glossary#long-data-type) type **regardless of a decimal separator** and returns it.
 
 # Syntax
@@ -22,6 +24,9 @@ InputText = "1000.4567"
 
 Result = fCLng(InputText)  'Returns 1000
 ```
+
+# Dependancies
+* No dependancies
 
 # See Also
 * [CLng](https://learn.microsoft.com/en-us/office/vba/language/concepts/getting-started/type-conversion-functions)
