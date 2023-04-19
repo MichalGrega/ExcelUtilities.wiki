@@ -1,4 +1,4 @@
-Module: [modStringFunctions](../../blob/main/Complete_Modules/modStringFunctions.bas)\
+Module: [modStringFunctions](../blob/main/Complete_Modules/modStringFunctions.bas)\
 \
 Function returns string with **recursively** serialized input variable. It accepts possibly anything.\
 \
