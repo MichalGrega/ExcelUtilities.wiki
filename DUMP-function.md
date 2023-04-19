@@ -2,7 +2,7 @@ Module: [modStringFunctions](../../blob/main/Complete_Modules/modStringFunctions
 \
 Function returns string with **recursively** serialized input variable. It accepts possibly anything.\
 \
-Function was written primarily to see the content of a Scripting.Dictionary object since in the Locals window only keys are shown but since a dictionary can hold anything as an item, this function also needs to serialize anything.\
+Function was written primarily to see the content of a Scripting.Dictionary object since in the Locals window only keys are shown but since a dictionary can hold anything as an item, this function also needs to serialize anything.
 
 # Syntax
 **DUMP**(Variable[, LineBreaks, ShowArrayIndexes, Deepness])\
