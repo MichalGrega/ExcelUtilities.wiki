@@ -1,3 +1,5 @@
+Module: [modStringFunctions.bas](../../blob/main/Complete_Modules/modStringFunctions.bas)\
+\
 Function is a wrapper for [[Convert|Convert-Function]] function.\
 Returns an array of result of the conversion.
 # Syntax
@@ -54,6 +56,8 @@ Dimensions(2, 1) = 13
 
 Result = Conv(Number, Dimensions) 'Result holds an array (5, 7, 9)
 ```
+# Dependancies
+* [[fCLng Function|fCLng-Function]]
 
 # See Also
 * [[Convert Function|Convert-Function]]
