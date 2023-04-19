@@ -57,4 +57,4 @@ Result = Conv(Number, Dimensions) 'Result holds an array (5, 7, 9)
 
 # See Also
 * [[Convert Function|Convert-Function]]
-* [[ConvRev|ConvRev-Function]]
+* [[ConvRev Function|ConvRev-Function]]
