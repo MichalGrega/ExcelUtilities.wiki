@@ -1,4 +1,4 @@
-Module: [modStringFunctions](../../blob/main/Complete_Modules/modStringFunctions.bas)
+Module: [modStringFunctions](../blob/main/Complete_Modules/modStringFunctions.bas)
 
 Function accepts an array that represents settings for the conversion, converts the number input accordingly and returns an array of results for each counter position. The result array will be 1 dimensional and will have lower and upper bound of the first dimension of the _InputArray_. \
 \
