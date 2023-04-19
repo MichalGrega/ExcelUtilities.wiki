@@ -1,4 +1,4 @@
-Module: [modStringFunctions](../../blob/main/Complete_Modules/modStringFunctions.bas)\
+Module: [modStringFunctions](../blob/main/Complete_Modules/modStringFunctions.bas)\
 \
 Function is a wrapper for [[Convert|Convert-Function]] function.\
 Returns an array of result of the conversion.
