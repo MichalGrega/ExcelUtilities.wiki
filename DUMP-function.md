@@ -5,7 +5,7 @@ Function returns string with **recursively** serialized input variable. It accep
 Function was written primarily to see the content of a Scripting.Dictionary object since in the Locals window only keys are shown but since a dictionary can hold anything as an item, this function also needs to serialize anything.
 
 # Syntax
-**DUMP**(Variable[, LineBreaks, ShowArrayIndexes, Deepness])\
+**DUMP**(Variable, [LineBreaks], [ShowArrayIndexes], [Deepness])\
 \
 The **DUMP** function syntax has these parts:
 
